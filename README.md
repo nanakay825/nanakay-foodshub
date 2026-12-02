@@ -1,3 +1,19 @@
+# NanaKay FoodsHub 🍲
+Modern restaurant website for a Ghanaian chop bar in Accra, Ashaiman-Lebanon Z2
+
+*Built with:* Next.js, TypeScript, Tailwind CSS
+
+*Features:*
+- Menu with prices in GH₵
+- WhatsApp ordering
+- Google Maps location
+- Fully mobile responsive
+
+*Author:* Nana K'ay - Accra, Ghana
+
+
+
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
